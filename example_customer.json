@@ -1,0 +1,11 @@
+{
+  "tenure_months": 6,
+  "monthly_charge": 93,
+  "support_tickets": 4,
+  "usage_hours": 14,
+  "late_payments": 2,
+  "contract": "Monthly",
+  "payment_method": "Manual",
+  "internet_service": "Fiber",
+  "autopay": "No"
+}
